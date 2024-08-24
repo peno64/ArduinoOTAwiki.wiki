@@ -50,3 +50,5 @@
 - The 10 µF capacitor is crucial to prevent an automatic reset of the Arduino Nano during the bootloader burning process.
 
 Following these steps should allow you to successfully replace the bootloader of your Arduino Mega using an Arduino Nano. Good luck!
+
+See also [https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/](https://docs.arduino.cc/built-in-examples/arduino-isp/ArduinoISP/)
