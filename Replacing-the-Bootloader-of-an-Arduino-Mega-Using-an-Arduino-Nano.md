@@ -1,5 +1,3 @@
-# Replacing the Bootloader of an Arduino Mega Using an Arduino Nano
-
 ## Requirements
 
 1. **Arduino Nano** (as the programmer)
