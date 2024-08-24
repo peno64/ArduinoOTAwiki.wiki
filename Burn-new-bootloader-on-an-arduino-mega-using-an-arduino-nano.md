@@ -48,6 +48,7 @@
 - If the connections are incorrect or there is an issue with the power supply, the burning process will not succeed. In such cases, check your wiring and try again.
 - The Arduino Nano must receive proper power via USB. Make sure it is well connected to the computer.
 - The 10 µF capacitor is crucial to prevent an automatic reset of the Arduino Nano during the bootloader burning process.
+- Note that the Arduino Nano is powered via USB and that it's 5V pin is connected to the 5V pin of the Arduino Mega to power it. So don't connect the USB of the Arduino Mega to your computer at this moment. Once the bootloader is uploaded, at least the 5V and RESET cable should be disconnected and USB from the Nano should be disconnected before connected the USB of the Mega to your computer.
 
 Following these steps should allow you to successfully replace the bootloader of your Arduino Mega using an Arduino Nano. Good luck!
 
