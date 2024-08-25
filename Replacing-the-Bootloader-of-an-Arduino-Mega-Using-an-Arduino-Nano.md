@@ -33,8 +33,7 @@
 
 ### 4. Burning the Bootloader
 
-- In the Arduino IDE, go to **Tools** > **Board** and select the correct board for your target (in this case, **Arduino Mega 2560**).
-- Go to **Tools** > **Processor** and make sure **ATmega2560 (Mega 2560)** is selected.
+- In the Arduino IDE, go to **Tools** > **Board** and select the correct board for your target (in this case, **Arduino Mega 2560** or Optiboot8-avr (in Sketchbook)).
 - Go to **Tools** > **Programmer** and select **Arduino as ISP**.
 - Go to **Tools** and click on **Burn Bootloader**.
 
