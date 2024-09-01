@@ -35,6 +35,7 @@
 
 - In the Arduino IDE, go to **Tools** > **Board** and select the correct board for your target (in this case, **Arduino Mega 2560** or Optiboot8-avr (in Sketchbook)).
 - Go to **Tools** > **Programmer** and select **Arduino as ISP**.
+- Select the correct serial port
 - Go to **Tools** and click on **Burn Bootloader**.
 
   This will start the process of burning the bootloader onto the Arduino Mega. If everything is correctly connected, the Arduino IDE should display a message indicating that the bootloader was successfully burned.
