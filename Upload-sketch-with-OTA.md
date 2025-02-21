@@ -18,3 +18,5 @@ See example [https://github.com/JAndrassy/ArduinoOTA/blob/master/examples/OTEthe
 ![image](https://github.com/user-attachments/assets/3a66dc25-81f8-44d9-91a5-e02564746162)
 
 ![image](https://github.com/user-attachments/assets/0f1d6d0f-54b2-455b-b72e-d686e9de6c8a)
+
+- Make sure that the code to make OTA possible is incorporated in your sketch. See the example above. Without that code, OTA is not possible and upload over USB is the only way to upload a new sketch.
