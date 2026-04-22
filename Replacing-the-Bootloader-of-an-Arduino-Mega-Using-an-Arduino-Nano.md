@@ -12,7 +12,11 @@
 - Connect the Arduino Nano to your computer via USB.
 - Open the Arduino IDE.
 - Go to **File** > **Examples** > **11.ArduinoISP** > **ArduinoISP**.
+- Choose correct COM port via Tools, Port: COMx
+- Tools, Board, Arduino AVR Boards, Arduino Nano
+- Tools, Processor, ATmega328 (Old Bootloader)
 - Upload the `ArduinoISP` sketch to the Nano by clicking the upload button.
+- Disconnect USB
 
 ### 2. Connecting a 10 µF Capacitor
 
